@@ -4,6 +4,7 @@ import GameCard from "./GameCard";
 import GameForm from "./GameForm";
 
 function Library() {
+  //datos mockeados
   const [games, setGames] = useState([
     {
       id: 1,
